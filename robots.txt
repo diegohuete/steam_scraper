@@ -1,0 +1,24 @@
+Host: store.steampowered.com
+User-Agent: *
+Disallow: /share/
+Disallow: /news/externalpost/
+Disallow: /account/emailoptout/?*token=
+Disallow: /login/?*guestpasskey=
+Disallow: /join/?*redir=
+Disallow: /account/ackgift/
+Disallow: /email/
+Disallow: /widget/
+
+Se ha consultado el archivo robots.txt del sitio web de Steam con el objetivo de identificar posibles restricciones de acceso por parte de los usuarios.
+En dicho archivo se especifican varias rutas restringidas, como share, news, account, login, join, email o widget, relacionadas con funcionalidades privadas o sensibles de los usuarios del sitio web.
+
+Sin embargo, las rutas utilizadas en este proyecto (/search/ y /app/) no se encuentran dentro de las secciones restringidas, por lo que el acceso a estas páginas públicas es permitido.
+
+En consecuencia, el proceso de web scraping realizado respeta las directrices establecidas por el archivo robots.txt, accediendo únicamente a contenido público y no restringido.
+
+Además, se han seguido buenas prácticas en la recolección de datos para evitar sobrecargar el servidor y cumplir con prácticas éticas:
+    Se ha limitado el número de solicitudes a 100 videojuegos.
+    Se ha introducido un retardo entre peticiones.
+    Se ha utilizado un encabezado User-Agent para simular el comportamiento de un navegador.
+    Se han implementado mecanismos de control de errores ante fallos de conexión.
+    Los datos han sido recolectados exclusivamente con fines académicos.
